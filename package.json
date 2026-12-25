@@ -1,0 +1,47 @@
+{
+  "name": "potatoepic-auto-adapter",
+  "version": "1.0.0",
+  "description": "Dynamic JS auto-adapter for PotatoEpic HTTP signing and SHA-256 verification via isolated AST-sliced sandbox execution.",
+  "type": "module",
+  "license": "LGPL-3.0-or-later",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./slice": "./src/slice.mjs",
+    "./sandbox": "./src/sandbox.mjs",
+    "./adapter": "./src/adapter.mjs",
+    "./runtime": "./src/runtime.mjs"
+  },
+  "bin": {
+    "potatoepic-auto-adapter": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "LICENSE",
+    "COPYING",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "acorn": "^8.15.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AlwayswinTeam/PotatoEpicAutoAdapter.git"
+  },
+  "keywords": [
+    "potatoepic",
+    "http-signing",
+    "sha256",
+    "hmac-sha256",
+    "ast-slicing",
+    "vm-sandbox",
+    "alwayswin"
+  ]
+}
