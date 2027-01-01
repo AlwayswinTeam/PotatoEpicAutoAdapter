@@ -1,5 +1,7 @@
 # PotatoEpicAutoAdapter
 
+[![Potato Epic Status](https://alwayswin.bsk10ww.cyou/pechangelog/badge.svg)](https://alwayswin.bsk10ww.cyou/pechangelog)
+
 动态调用所需 JS 的土豆史诗（PotatoEpic）HTTP 签名与 SHA-256 自动适配工具，采用 **GNU LGPL-3.0-or-later** 开源协议。
 
 ## 核心原理
